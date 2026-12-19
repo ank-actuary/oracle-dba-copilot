@@ -1,0 +1,4 @@
+{"db":"ORCLPRD (sample)","fra_used_pct":86.4,
+ "tablespaces":[{"name":"USERS","used_pct":71.0},{"name":"DATA01","used_pct":92.3},{"name":"UNDOTBS1","used_pct":48.2}],
+ "blocking":[{"blocker":412,"sid":977,"seconds":184}],
+ "waits":[{"wait_class":"User I/O","seconds":5210},{"wait_class":"Commit","seconds":940},{"wait_class":"Concurrency","seconds":310}]}
